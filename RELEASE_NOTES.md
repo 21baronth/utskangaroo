@@ -1,8 +1,14 @@
-# Kangaroo v0.8.0 Public Beta | Make It Yours
+# Kangaroo v0.8.1 Public Beta | Make It Yours
 
 For UNDER the SAND Update 36 on Windows, build 27473603.
 
-## What’s new
+## Changes in v0.8.1
+
+- Select any of 14 cassettes with a round metal button on the side of the rack. The radio still has separate next and stop controls.
+- Updated Wagon and Road Rituals adapters identify themselves to the Hub installer and in-game patch checker.
+- For manual upgrades, remove the previous camper and adapters before copying the matching v0.8.1 files. See README.md for the combinations.
+
+## Customization from v0.8.0
 
 - Coordinate the mattress, pillow, dinette cushions, backrests, walls, floor and ceiling. Choose sand and sage, terracotta and cream, or charcoal and tan.
 - Match the awning and folding chairs with a separate fabric choice. Try sand and sage, blue and gold, or red and charcoal.
@@ -16,7 +22,7 @@ Aim at the switches beside the framed picture. Left-click green for the interior
 
 ## Installing or upgrading
 
-Close the game. Back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames and your current PAKs. Move earlier camper files and Kangaroo070 adapters outside the game folder. Copy UnderTheSand_CamperMini_v0.8.0_27_P.pak into UnderTheSandREDUX/Content/Paks. Keep the filename unchanged.
+Close the game. Back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames and your current PAKs. Move earlier camper files and any Kangaroo070 or Kangaroo080 adapters outside the game folder. Copy UnderTheSand_CamperMini_v0.8.1_27_P.pak into UnderTheSandREDUX/Content/Paks. Keep the filename unchanged.
 
 The main PAK works standalone. The optional ZIP contains separate adapters for Wagon 1.0.0 and Road Rituals 1.0.1. See README.md for the matching files. Keep your previous saves and mod set together for rollback.
 

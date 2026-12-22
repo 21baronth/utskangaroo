@@ -1,4 +1,4 @@
-# Baron's UNDER the SAND | Kangaroo v0.8.0 Public Beta | Make It Yours
+# Baron's UNDER the SAND | Kangaroo v0.8.1 Public Beta | Make It Yours
 
 > Unofficial community project by 21baronth. Read [IndieMax’s Modding Policy](https://steamcommunity.com/sharedfiles/filedetails/?id=3857664895) and the [project guidelines](MODDING_POLICY.md) before use or distribution.
 
@@ -6,16 +6,14 @@
 
 A towable camper with folding stairs, a working bed, Queen of Sand and 39 cargo mounts.
 
-[**Standalone PAK**](https://github.com/21baronth/utskangaroo/releases/download/v0.8.0/UnderTheSand_CamperMini_v0.8.0_27_P.pak) · [**ZIP with player guide**](https://github.com/21baronth/utskangaroo/releases/download/v0.8.0/Kangaroo_v0.8.0_Public_Beta.zip) · [**Optional compatibility patches**](https://github.com/21baronth/utskangaroo/releases/download/v0.8.0/Kangaroo_v0.8.0_Optional_Compatibility.zip) · [Release notes](https://github.com/21baronth/utskangaroo/releases/tag/v0.8.0)
-
 For Windows Update 36, build 27473603. Requires a purchased copy of UNDER the SAND. Extract the main ZIP or use the identical standalone PAK.
 
 ## Install on Windows
 
 1. Close the game. Back up the SaveGames folder under %LOCALAPPDATA%/UnderTheSandREDUX/Saved.
 2. In Steam, browse the local files for UNDER the SAND. Open UnderTheSandREDUX/Content/Paks.
-3. Move older UnderTheSand_CamperMini, CamperMini_CollisionProfile and Kangaroo070 compatibility PAKs outside Paks. Keep them with your backup.
-4. Copy only UnderTheSand_CamperMini_v0.8.0_27_P.pak into Paks. Keep its filename. If you use Wagon or Road Rituals, follow the compatibility section before starting the game.
+3. Move older UnderTheSand_CamperMini, CamperMini_CollisionProfile, Kangaroo070 and Kangaroo080 compatibility PAKs outside Paks. Keep them with your backup.
+4. Copy only UnderTheSand_CamperMini_v0.8.1_27_P.pak into Paks. Keep its filename. If you use Wagon or Road Rituals, follow the compatibility section before starting the game.
 
 This compiled PAK runs with the base game. No Python, UE4SS, earlier camper PAK or separate UTTAF installation is required.
 
@@ -33,18 +31,16 @@ The standalone PAK needs no adapters. If you use the mods below, extract only th
 
 | Installed mod | Optional patch |
 | --- | --- |
-| Wagon 1.0.0 | UnderTheSand_Kangaroo080_Wagon_43_P.pak |
-| Road Rituals 1.0.1 | UnderTheSand_Kangaroo080_RoadRituals_43_P.pak |
+| Wagon 1.0.0 | UnderTheSand_Kangaroo081_Wagon_43_P.pak |
+| Road Rituals 1.0.1 | UnderTheSand_Kangaroo081_RoadRituals_43_P.pak |
 
-Use both files if you have both mods. Move the older Wagon Return beta14/15 patch outside Paks when using the Wagon adapter. The adapter includes the return changes. Other versions may conflict.
-
-The mixed test setup also included UTTAF 2.17.1 with its separate Kangaroo spare-wheel patch, Sierra 1.1.1 and its compatibility patch, BaronCombined v36.1, BaronInstalledMods and BaronSpawnShortcuts. Those mods are separate downloads. Keep the spare-wheel patch if you already use that UTTAF setup. Avoid stacking replacements for player controls, level logic, saves, paint or wheels unless they have been checked together.
+Use both adapters if both mods are installed. The Wagon adapter includes the return logic. Remove older Wagon Return, Wagon + Kangaroo, Road Rituals + Kangaroo and BaronCombined patches. Keep the separate spare wheel patch with UTTAF 2.17.1 and the Sierra compatibility patch if using Sierra 1.1.1 with UTTAF. The Hub installer selects these files automatically.
 
 To roll back, close the game, move the Kangaroo PAK and its optional adapters outside Paks and restore the matching previous mods and save backup. Do not load your only copy of a modded save without its mods. Report problems with your mod list, tow vehicle, cargo and steps to reproduce.
 
 Camper model, collision and framed picture supplied by the project owner. Integration and testing assisted by OpenAI Codex. Built for UNDER the SAND using its native game systems.
 
-## Make It Yours in v0.8.0
+## Make It Yours in v0.8.1
 
 Find the three switches beside the framed pickup picture on the back wall. Aim at a switch to see the current selection. Left-click to cycle.
 
@@ -63,7 +59,7 @@ Save normally to keep your choices. Campers in older saves start with the origin
 
 ### Cassette radio
 
-Put collected tapes in the wall rack. Left-click the small green button beside any of the 14 cells to play that tape. The radio above the curtains has a green button to advance to the next mounted tape and a red button to stop. An empty cell leaves the current tape playing. Tracks advance within the selected playlist. Removing the playing tape stops playback.
+Put collected tapes in the wall rack. Left-click the round metal button beside any of the 14 cells to play that tape. The radio above the curtains has a green button to advance to the next mounted tape and a red button to stop. An empty cell leaves the current tape playing. Tracks advance within the selected playlist. Removing the playing tape stops playback.
 
 ### Setting up camp
 
