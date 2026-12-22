@@ -1,10 +1,12 @@
-# Baron's UNDER the SAND | Kangaroo v0.8.1 Public Beta | Make It Yours
+# Baron's UNDER the SAND | Kangaroo v0.8.2 Public Beta | Campsite entry fix
 
 > Unofficial community project by 21baronth. Read [IndieMax’s Modding Policy](https://steamcommunity.com/sharedfiles/filedetails/?id=3857664895) and the [project guidelines](MODDING_POLICY.md) before use or distribution.
 
 [**Baron's Mod Hub**](https://21baronth.github.io/utsmods/) · Browse all UNDER the SAND mods and tools
 
 A towable camper with folding stairs, a working bed, Queen of Sand and 39 cargo mounts.
+
+**New in v0.8.2** — With the campsite deployed, open the door and wait for the steps to unfold. You can walk straight in and out. Upgrading from v0.8.1? Replace just the main camper PAK and keep your existing compatibility patches.
 
 For Windows Update 36, build 27473603. Requires a purchased copy of UNDER the SAND. Extract the main ZIP or use the identical standalone PAK.
 
@@ -13,7 +15,7 @@ For Windows Update 36, build 27473603. Requires a purchased copy of UNDER the SA
 1. Close the game. Back up the SaveGames folder under %LOCALAPPDATA%/UnderTheSandREDUX/Saved.
 2. In Steam, browse the local files for UNDER the SAND. Open UnderTheSandREDUX/Content/Paks.
 3. Move older UnderTheSand_CamperMini, CamperMini_CollisionProfile, Kangaroo070 and Kangaroo080 compatibility PAKs outside Paks. Keep them with your backup.
-4. Copy only UnderTheSand_CamperMini_v0.8.1_27_P.pak into Paks. Keep its filename. If you use Wagon or Road Rituals, follow the compatibility section before starting the game.
+4. Copy only UnderTheSand_CamperMini_v0.8.2_27_P.pak into Paks. Keep its filename. If you use Wagon or Road Rituals, follow the compatibility section before starting the game.
 
 This compiled PAK runs with the base game. No Python, UE4SS, earlier camper PAK or separate UTTAF installation is required.
 
@@ -34,13 +36,13 @@ The standalone PAK needs no adapters. If you use the mods below, extract only th
 | Wagon 1.0.0 | UnderTheSand_Kangaroo081_Wagon_43_P.pak |
 | Road Rituals 1.0.1 | UnderTheSand_Kangaroo081_RoadRituals_43_P.pak |
 
-Use both adapters if both mods are installed. The Wagon adapter includes the return logic. Remove older Wagon Return, Wagon + Kangaroo, Road Rituals + Kangaroo and BaronCombined patches. Keep the separate spare wheel patch with UTTAF 2.17.1 and the Sierra compatibility patch if using Sierra 1.1.1 with UTTAF. The Hub installer selects these files automatically.
+Use both adapters if both mods are installed. The Wagon adapter includes the return logic. Remove older Wagon Return, Wagon + Kangaroo, Road Rituals + Kangaroo and BaronCombined patches. Keep the separate spare wheel patch with UTTAF 2.17.1 and the Sierra compatibility patch if using Sierra 1.1.1 with UTTAF. The v0.8.1 adapters are unchanged for this build.
 
 To roll back, close the game, move the Kangaroo PAK and its optional adapters outside Paks and restore the matching previous mods and save backup. Do not load your only copy of a modded save without its mods. Report problems with your mod list, tow vehicle, cargo and steps to reproduce.
 
 Camper model, collision and framed picture supplied by the project owner. Integration and testing assisted by OpenAI Codex. Built for UNDER the SAND using its native game systems.
 
-## Make It Yours in v0.8.1
+## Make It Yours in v0.8.0 and later
 
 Find the three switches beside the framed pickup picture on the back wall. Aim at a switch to see the current selection. Left-click to cycle.
 

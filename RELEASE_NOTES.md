@@ -1,12 +1,17 @@
-# Kangaroo v0.8.1 Public Beta | Make It Yours
+# Kangaroo v0.8.2 Public Beta | Campsite entry fix
 
 For UNDER the SAND Update 36 on Windows, build 27473603.
+
+## Changes in v0.8.2
+
+- The walking surface under the folding stairs now reaches the ground when the stabilizers are down. Walk through the open doorway without jumping or crouching.
+- Keep the existing v0.8.1 compatibility adapters. Replace only the main camper PAK.
 
 ## Changes in v0.8.1
 
 - Select any of 14 cassettes with a round metal button on the side of the rack. The radio still has separate next and stop controls.
 - Updated Wagon and Road Rituals adapters identify themselves to the Hub installer and in-game patch checker.
-- For manual upgrades, remove the previous camper and adapters before copying the matching v0.8.1 files. See README.md for the combinations.
+- The same adapters work with v0.8.2. See README.md for the supported combinations.
 
 ## Customization from v0.8.0
 
@@ -22,7 +27,7 @@ Aim at the switches beside the framed picture. Left-click green for the interior
 
 ## Installing or upgrading
 
-Close the game. Back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames and your current PAKs. Move earlier camper files and any Kangaroo070 or Kangaroo080 adapters outside the game folder. Copy UnderTheSand_CamperMini_v0.8.1_27_P.pak into UnderTheSandREDUX/Content/Paks. Keep the filename unchanged.
+Close the game. Back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames and your current PAKs. Move earlier camper files and any Kangaroo070 or Kangaroo080 adapters outside the game folder. Copy UnderTheSand_CamperMini_v0.8.2_27_P.pak into UnderTheSandREDUX/Content/Paks. Keep the filename unchanged.
 
 The main PAK works standalone. The optional ZIP contains separate adapters for Wagon 1.0.0 and Road Rituals 1.0.1. See README.md for the matching files. Keep your previous saves and mod set together for rollback.
 
