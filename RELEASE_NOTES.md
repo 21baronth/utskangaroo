@@ -1,29 +1,31 @@
-# Kangaroo v0.6.0 public beta · Living on the Road
+# Kangaroo v0.8.0 Public Beta | Make It Yours
 
-For UNDER the SAND on Windows, Update 36 (build 27473603).
+For UNDER the SAND Update 36 on Windows, build 27473603.
 
-## Highlights
+## What’s new
 
-- Play mounted cassettes from the camper radio. Green starts the first track or advances to the next tape. Red stops playback.
-- Park and unhitch to unfold an awning, two usable chairs and four ground-adjusting stabilizers. The camper levels itself and packs up automatically when hitched.
-- Aim at either unfolded seat and left-click to sit. Press Jump (Space by default) to stand.
-- Blinds, curtains and the microwave door remember their positions. Mounted cargo stays associated with its camper.
-- Ctrl+Y checks the space occupied by nearby campers, including after save and reload. Move to a separate open area to spawn another.
+- Coordinate the mattress, pillow, dinette cushions, backrests, walls, floor and ceiling. Choose sand and sage, terracotta and cream, or charcoal and tan.
+- Match the awning and folding chairs with a separate fabric choice. Try sand and sage, blue and gold, or red and charcoal.
+- Click the framed picture above the cat to switch between the original pickup artwork and two new desert scenes.
+- Repaint the exterior with a vehicle spray can. The door follows the body. Kangaroo now saves the paint color, rust parameter and metallic finish alongside each trailer.
+- Each camper remembers its own interior, fabric and picture. Restoring the original decor keeps the exterior paint.
 
-## Installation
+## Try it
 
-Back up your saves, close the game and move old CamperMini and CamperMini collision patches out of the Paks folder. Copy only `UnderTheSand_CamperMini_v0.6.0_27_P.pak` to `UnderTheSandREDUX/Content/Paks`. Keep the filename unchanged. No separate UTTAF or UE4SS installation is required.
+Aim at the switches beside the framed picture. Left-click green for the interior, blue for outdoor fabric and red to restore defaults. The prompt shows the current selection. On foot, Ctrl+Y spawns a camper if there is enough room. Park and unhitch before deploying the campsite.
 
-On foot, leave at least 10 metres clear ahead and press **Ctrl+Y**. Use the green exterior switch behind the door to set up camp.
+## Installing or upgrading
 
-**Standalone beta.** The v0.5.1 installer and compatibility patches target the older version. Back up your saves and move old Kangaroo patches outside the Paks folder before testing v0.6.0. If you depend on those patches, stay on [v0.5.1](https://github.com/21baronth/utskangaroo/releases/tag/v0.5.1) until your combination is verified.
+Close the game. Back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames and your current PAKs. Move earlier camper files and Kangaroo070 adapters outside the game folder. Copy UnderTheSand_CamperMini_v0.8.0_27_P.pak into UnderTheSandREDUX/Content/Paks. Keep the filename unchanged.
 
-## Beta notes
+The main PAK works standalone. The optional ZIP contains separate adapters for Wagon 1.0.0 and Road Rituals 1.0.1. See README.md for the matching files. Keep your previous saves and mod set together for rollback.
 
-The new spawn check does not remove duplicates already stored in older saves. Restore a backup from before the duplicate appeared if needed. Choose clear, reasonably level ground. Other mods that replace shared controllers, item logic or save assets may conflict. See the [player guide](https://github.com/21baronth/utskangaroo/blob/v0.6.0/README.md) for details and rollback instructions.
+## Beta limitations
 
-When reporting an issue, include your game build, other mods, vehicle, cargo, terrain and steps to reproduce it.
+- Older saves without finish data use the original colors. A color lost before upgrading cannot be recovered.
+- Keep chair exits clear. The warning can miss items dropped after setup. Camp starts packed and audio stops on level load.
+- A poorly serviced Wagon can stall on steep grades. Avoid backing down a grade with the trailer at a sharp angle.
+- Return home with the camper hitched. The return feature covers the attached trailer. Parked trailers elsewhere are outside its scope.
+- Compatibility depends on exact mod versions and load order. Back up saves before changing your mod set.
 
-## Credits
-
-Original camper model by [slvpnk](https://www.cgtrader.com/designers/slvpnk), adapted by Baron. UNDER the SAND belongs to IndieMax. Integration and testing assisted by OpenAI Codex (GPT-6).
+Report issues at https://github.com/21baronth/utskangaroo/issues with the game build, PAK filenames, vehicle, cargo and steps to reproduce.
